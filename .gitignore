@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+*.pt
+*.pth
+*.tar
+
+data/
+dataset/
+saved_dict/
+checkpoint/
+checkpoints/
+
+result/
+results/

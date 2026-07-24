@@ -1,0 +1,12031 @@
+{
+  "神经": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 13,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4868": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5307": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "神经病": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 5,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4567": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "垃圾": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 58,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1796": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "1769": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "艹": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 5,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5685": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "草": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 27,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5770": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "辣鸡": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 5,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "6793": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "7883": {
+    "categories": [
+      "LGBT",
+      "general",
+      "region",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视",
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "傻逼": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 10,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1004": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "6873": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "萨比": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5855": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3683": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "煞笔": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4208": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5011": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "沙软": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3763": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "6763": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "沙軟": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "6727": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "法西斯": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 8,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3791": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "6205": {
+    "categories": [
+      "general",
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "3172": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "几把": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 6,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1126": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2828": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "肥猪": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 8,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5503": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4343": {
+    "categories": [
+      "general",
+      "racism",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "尼玛": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 11,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2225": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "4377": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "傻X": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "166": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "舔狗": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 75,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5654": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "4318": {
+    "categories": [
+      "general",
+      "racism",
+      "region",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "狗": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 231,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "猪": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 67,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "废物": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 10,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2426": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4289": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "儒猴": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1027": {
+    "categories": [
+      "general",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "4347": {
+    "categories": [
+      "general",
+      "racism",
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "他妈": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 13,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "800": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1968": {
+    "categories": [
+      "general",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "鬼话": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "7787": {
+    "categories": [
+      "general",
+      "racism",
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "6413": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "脑瘫": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 8,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5554": {
+    "categories": [
+      "general",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "4611": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "巨婴": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2342": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2048": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "驴": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 8,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "7723": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "蠢驴": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "6111": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "特么": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 12,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4294": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "720": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "捏麻麻的": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2934": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "7937": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4638": {
+    "categories": [
+      "general",
+      "region",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "绿毛龟": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5344": {
+    "categories": [
+      "general",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "3688": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "7991": {
+    "categories": [
+      "general",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "不得house": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "679": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "2533": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "150": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "157": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "163": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "161": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "147": {
+    "categories": [
+      "general",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "你妈妈的": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "872": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "捏妈妈的": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "小屁孩": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2207": {
+    "categories": [
+      "general",
+      "racism",
+      "region",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "2230": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2111": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "弱智": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 7,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2483": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3255": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "批": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 124,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2821": {
+    "categories": [
+      "LGBT",
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视",
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "贵物": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 8,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "6586": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "畜生": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4523": {
+    "categories": [
+      "general",
+      "racism",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "4495": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "蛆": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 47,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "6025": {
+    "categories": [
+      "LGBT",
+      "general",
+      "racism",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视",
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "屎": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 30,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2241": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "货色": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 9,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "6573": {
+    "categories": [
+      "general",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "5682": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "勾八": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1256": {
+    "categories": [
+      "general",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "1061": {
+    "categories": [
+      "general",
+      "region",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "妈的": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 12,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "傻卵": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 5,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1317": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "啥卵": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1567": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "放屁": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3123": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "牛鬼蛇神": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4281": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "6026": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "精神病": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 9,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5125": {
+    "categories": [
+      "general",
+      "racism",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "狗屁": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 6,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "猪精": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "沸物": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3778": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "伞兵": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 6,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "835": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1070": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "乞丐": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 7,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "737": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "681": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "疯狗": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4556": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "嘴炮": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 5,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1673": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4152": {
+    "categories": [
+      "general",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "鬼母": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 5,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3678": {
+    "categories": [
+      "general",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "智障": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "7397": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "变态": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 35,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1359": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2578": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "他妈的": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "你妈的": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "你他妈的": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "鸟事": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "7881": {
+    "categories": [
+      "general",
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "752": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "活该": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 31,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3833": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "6421": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "操蛋": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3082": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "6028": {
+    "categories": [
+      "general",
+      "region",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "烂裤裆": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 11,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4162": {
+    "categories": [
+      "general",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "6175": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "6164": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "孝子": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 8,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2105": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2094": {
+    "categories": [
+      "general",
+      "racism",
+      "region",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "奴隶": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 24,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1958": {
+    "categories": [
+      "general",
+      "racism",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "7405": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "死一死": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3647": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "671": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "傻B": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "144": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "爆杀": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 5,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4255": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3324": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "下头": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 13,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "678": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1928": {
+    "categories": [
+      "general",
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "鲨bee": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "7835": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "8815": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "8154": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "牲口": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 5,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4291": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1366": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "吸血虫": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1429": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "6117": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "6001": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "吸血鬼": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "吊": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 12,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1396": {
+    "categories": [
+      "general",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "网曝": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5381": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3284": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "网暴": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3274": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "畜牲": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "孽": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 12,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2121": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "寄生虫": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 12,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2164": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "弱指": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2900": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "坦克": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 8,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1788": {
+    "categories": [
+      "general",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "1046": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "鲨鼻": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "7965": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "捧杀": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2942": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "寄吧": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 9,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1416": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "p事": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "158": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "贱": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 23,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "6583": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "蠢": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 40,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "傻子": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 12,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "粪": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 11,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5116": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "崽子": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2312": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "苟": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 13,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5732": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "穷b": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4956": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "魔怔": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 14,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "7795": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2585": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "牛头人": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "782": {
+    "categories": [
+      "general",
+      "racism",
+      "region",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "牛马": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "7716": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "乐子人": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "727": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "鸵鸟": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "7893": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "呆子": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1438": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "歪皮": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3639": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "4649": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "憨憨": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2736": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "矮子": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4765": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "蒻痣": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5894": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4582": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "撒币": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3054": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2355": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "小丑": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 12,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "682": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "你妈": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 10,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "菊花": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5825": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5709": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "喷子": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 5,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1613": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "傻*": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "115": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "给爷爬": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5314": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4267": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4260": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "狗腿子": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5597": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "÷剩": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "193": {
+    "categories": [
+      "general",
+      "sexism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "1197": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "恶熏": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2626": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4221": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "鼠鼠": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "7962": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "僵尸": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 5,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1018": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2221": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "暴毙": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3687": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "孙杂": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2101": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3325": {
+    "categories": [
+      "general",
+      "racism",
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "杂皮": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "有大病": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3300": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1920": {
+    "categories": [
+      "general",
+      "racism",
+      "region",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "你是个什么东西": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3221": {
+    "categories": [
+      "general",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "702": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "784": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "691": {
+    "categories": [
+      "general",
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "沙币": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "白莲": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4635": {
+    "categories": [
+      "general",
+      "racism",
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "5813": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "沙峦": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2287": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "熊孩子": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4220": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "嘿涩蕙": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1678": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "3886": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5936": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "瘪三": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4610": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "676": {
+    "categories": [
+      "general",
+      "racism",
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "老鼠": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 12,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5439": {
+    "categories": [
+      "LGBT",
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视",
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "二极管": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "753": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "3353": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5052": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "恶心": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 214,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2552": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "下三滥": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4010": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "双标": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 46,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1352": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3403": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "口区": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1277": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "蛀虫": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "6024": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "搅屎棍": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3009": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3471": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "蛆丝": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "692": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "傻呗": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1446": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "强奸犯": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2487": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1960": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4306": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "吃枣药丸": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1391": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3365": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5790": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "709": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "呸": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1459": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "这b": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "6821": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "铁花生": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "7188": {
+    "categories": [
+      "general",
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "牠": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4284": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "吉拔": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1395": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2869": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "屌逼": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2239": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "冲爆": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1103": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "孽畜": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "眼瞎": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4706": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4735": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "小鬼": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "淦死": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3911": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "淦": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "瘠薄": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4603": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5946": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "跪舔": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 17,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "6661": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "塌马": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "1847": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "跪族": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 5,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3184": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "粪蛋": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "乐色": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 6,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "渣子": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3942": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "杂毛": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "色狼": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4331": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "杂碎": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4810": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "杂种": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 10,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4905": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "沙口": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "瞎": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 33,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "鬼子": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 42,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "奴才": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "2798": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "走狗": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 7,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "6624": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "爪牙": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 6,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4259": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "4280": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "败类": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "6571": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5102": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "憨批": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "狗东西": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "街溜子": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "6125": {
+    "categories": [
+      "general",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "3977": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "诡雷": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "6417": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "7440": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "烂裤子": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "色胚": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "5524": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "狗贼": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "6592": {
+    "categories": [
+      "general",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "丁丁": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "672": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "强奸": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 16,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "造孽": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "6863": {
+    "categories": [
+      "general",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "pussy": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "11227": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "8565": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "8179": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "一棒子打死": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 7,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3472": {
+    "categories": [
+      "general",
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "2802": {
+    "categories": [
+      "general",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "杠精": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "3339": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "tm": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 9,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "9908": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "jb": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 6,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "13063": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "sj": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "8334": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "sb": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 5,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "12359": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "nm": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "156": {
+    "categories": [
+      "general",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "8175": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "der": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "9157": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "nt": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 26,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "8495": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "tmd": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "8168": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "qj": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 7,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "159": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "md": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "11399": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "fw": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 6,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "148": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "8220": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "j8": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "152": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "8156": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "ntr": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "8180": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "zz": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 8,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "168": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "8253": {
+    "categories": [
+      "general",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "lkd": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 13,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "154": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "8197": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "ex": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 14,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "9577": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "pua": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 11,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "8139": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "qs": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "11974": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "loser": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "12264": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "9520": {
+    "categories": [
+      "general"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "一般攻击",
+      "侮辱表达",
+      "贬损表达"
+    ]
+  },
+  "基佬": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 104,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "1825": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "878": {
+    "categories": [
+      "LGBT",
+      "racism",
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "炼铜": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 7,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "4159": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "7198": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "txl": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 67,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "162": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "8206": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "8178": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "基蛆": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "男同": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 95,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "4511": {
+    "categories": [
+      "LGBT",
+      "racism",
+      "region",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "1398": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "反同": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 115,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "1353": {
+    "categories": [
+      "LGBT",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "恐同": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 15,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "2607": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "同志": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 19,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "2562": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "gay": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 42,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "149": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "143": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "167": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "通讯录": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 25,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "6858": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "6380": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "2497": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "撑同": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 15,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "3053": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "鸡老": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "直佬": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 9,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "4684": {
+    "categories": [
+      "LGBT",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "反铜": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "艾基": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "5687": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "艾兹佬": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "1074": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "男铜": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "鸡佬": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "ltp": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "10413": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "8187": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "屠同": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "2248": {
+    "categories": [
+      "LGBT",
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视",
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "繁殖批": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "5246": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "3658": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "染艾": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 22,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "3381": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "同杏恋": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "3331": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "2605": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "断袖": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "3171": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "6153": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "龙阳之好": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "7987": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "7345": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "722": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "1962": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "击佬": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "1140": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "男童": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "4997": {
+    "categories": [
+      "LGBT"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性少数身份",
+      "性少数刻板印象",
+      "性少数歧视"
+    ]
+  },
+  "黑叔叔": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "7946": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "1356": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "原": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 286,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "1333": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "洋大人": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "3817": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "洋爹": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "4269": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "默": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 156,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "7949": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "白楠": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "3507": {
+    "categories": [
+      "racism",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "n哥": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "1520": {
+    "categories": [
+      "racism",
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "ni哥": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "10560": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "歪果仁": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 5,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "3362": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "785": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "歪果": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 7,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "泥娃娃": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "3799": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "2015": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "尼哥": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "泥哥": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "尼葛": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "5867": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黒鬼": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "昆仑奴": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 5,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "3204": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "796": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "泥鸽": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "7894": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "嘿鬼": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑蛆": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 19,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "跪虫族": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 18,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "虫族": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 20,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黒杂": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "7947": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑杂种": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑混": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 9,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "3921": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑砸": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 7,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "4790": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "混黑": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "嘿砸": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑泥鳅": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "7844": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "嘿蛆": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 5,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "嘿爹": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑爹": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑哥": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 12,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "嘿哥": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "猩猩": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 45,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "4342": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "命贵": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 9,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "1462": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑命贵": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 5,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "nigger": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "9949": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "8196": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑狗": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "泥革": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "7484": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "嘿狗": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "倪格": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "960": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "3419": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "嘿虫": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑虫": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "嗨人": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "1635": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑比": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 6,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "嘿比": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑逼": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "嘿逼": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "嘿砸肿": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "5514": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "犹太狗": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "4310": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "1922": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑杂碎": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑犬": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "4305": {
+    "categories": [
+      "racism",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "嘿嘿": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 11,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑黑": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 12,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "倪哥": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "反三非": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "7478": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "三非": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 23,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "反黑": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 13,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "小黑": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 33,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑枸": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "3375": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "嘿枸": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑猴子": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "洋垃圾": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 11,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑吹": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "1430": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑小子": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 7,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑玩意": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "4381": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "2692": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "嘿玩意": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "嘿杂碎": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "嘿杂种": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "人妖": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "1973": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "白皮猪": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "串串": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 7,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "706": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "嘿畜": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 8,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑畜": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "小二黑": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "小二嘿": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑贵": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "嘿贵": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 5,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑粪": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "类人猿": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "4351": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "人猿": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "舔黑": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑皮": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 21,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "嘿皮": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑乐色": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "嘿乐色": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑沙口": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "嘿沙口": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "墨": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 7,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "1874": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "默人": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "墨人": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑醋": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "7005": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑杂": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 7,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "默妖": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑猩猩": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 14,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "嘿猩猩": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "媚黑": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 48,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "2055": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "飞周人": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "7607": {
+    "categories": [
+      "racism",
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "1453": {
+    "categories": [
+      "racism",
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "鬼子虫类": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 29,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "虫混": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 43,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑非洲": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 5,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "3828": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "媚白": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "非洲佬": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "嘿硅": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "4795": {
+    "categories": [
+      "racism",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "黑硅": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑不溜秋": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "4904": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑子哥": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "灭默": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "4127": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "屠默": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "猎默": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "4333": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "杀默": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "反默": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "虫类": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 52,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "国际鬼子虫类": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 29,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "1744": {
+    "categories": [
+      "racism",
+      "region",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "7354": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "屠嘿": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "屠黑": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "媚嘿": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "凯乐奇": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 11,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "1132": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "1936": {
+    "categories": [
+      "racism",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "hr": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "8967": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "凯乐奇计划": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 8,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "6369": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "1153": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "凯勒奇": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "1239": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "凯勒奇计划": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "红毛鬼子": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "5273": {
+    "categories": [
+      "racism",
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "煤精": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "4209": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "类人": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 15,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑哥哥": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 6,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑妹妹": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "1987": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑族": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑娃娃": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "反白": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "跪洋": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "白皮": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 11,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "哥布林": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 8,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "2357": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "3360": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "肖万": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 8,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "5494": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "674": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "h人": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑北鼻": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "1266": {
+    "categories": [
+      "racism",
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "羊大人": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "5399": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "泥搁": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "3007": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "魄": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 7,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "7790": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "白腩": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "5583": {
+    "categories": [
+      "racism",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "黑男": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 18,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑女": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 49,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "1957": {
+    "categories": [
+      "racism",
+      "region",
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "崇洋媚外": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 13,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "2300": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "1912": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "黑淫": {
+    "categories": [
+      "racism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视"
+    ]
+  },
+  "3915": {
+    "categories": [
+      "racism",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "种族身份",
+      "种族刻板印象",
+      "种族歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "南满": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 14,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "1298": {
+    "categories": [
+      "region",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "4007": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "南蛮": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 11,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "6037": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "蛮子": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "棒子": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 13,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "小日本": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 6,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "3189": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "3315": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "漂亮国": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "4023": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "778": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "南大人": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 12,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "弯弯": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "2482": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "湾湾": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "3968": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "西八": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "棒男": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "棒女": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "山东葱": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "2255": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "5876": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "蛮": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 48,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "满子": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "蛮夷": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "1929": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "喃蛮": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "1586": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "南宋人": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "2129": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "西戎": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "2766": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "北狄": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "4313": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "东夷": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "北佬": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "偷井盖": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 34,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "982": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "759": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "4667": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "山越猴": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "6632": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "京巴": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "776": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "2349": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "九头鸟": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "736": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "东百": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "4636": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "白完": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "2130": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "胡建": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "5529": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "2456": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "陕蛋蛋": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "7362": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "百越": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "狗日的": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "红脖子": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "5556": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "巴铁": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "三哥": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "阿三": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "7350": {
+    "categories": [
+      "region",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "小鬼子": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "小日子": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "倭狗": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "963": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "倭": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "倭寇": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "2167": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "日杂": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "飞周": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 8,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "飞舟": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "5660": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "高卢乌鸡": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "7770": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "1306": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "723": {
+    "categories": [
+      "region",
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视",
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "美国佬": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "5401": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "乡巴佬": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "740": {
+    "categories": [
+      "region"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "地域身份",
+      "地域刻板印象",
+      "地域歧视"
+    ]
+  },
+  "婊": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 12,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "2040": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "婊子": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 6,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "拳师": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 31,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "2891": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "2360": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "开苞": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "2458": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "5731": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "骚": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 41,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "7746": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "绝育": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "5318": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "5509": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "奇趣蛋": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 5,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "6637": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "母狗": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 13,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "牧狗": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "4288": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "幕刃": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 55,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "2391": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "1145": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "慕刃": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "2710": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "亩人": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "774": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "鸡": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 88,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "龟男": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 26,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "龟楠": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "普信男": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 37,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "3249": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "928": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "普信": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 65,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "女拳": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 183,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "男拳": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 18,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "仙女": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 86,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "803": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "小仙女": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 67,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "小藓女": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "5968": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "女厕所": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 6,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "1329": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "2792": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "幕人": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "慕人": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "幕勾": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "慕勾": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "国铝": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "7199": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "亩狗": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "亩勾": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "亩篝": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "5068": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "亩刃": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "亩": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 12,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "龟仙人": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "姆蛆": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "1990": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "阿娜": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 13,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "2025": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "easygirl": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "9935": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "9375": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "eg": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 28,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "8181": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "÷女": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "姆搐": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "3012": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "蝈女": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "6067": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "木勾": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "3312": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "鲍鱼": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "7828": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "7824": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "妓女": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "1972": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "母拳": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "普信女": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 13,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "绿帽": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 16,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "2384": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "穆狗": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "4946": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "母猪": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 5,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "厌女": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 6,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "1328": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "硅南": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "粿": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "5126": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "公狗": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "1062": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "犬男": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "沐勾": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "3759": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "拳畜": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "母畜": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "牧人": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "钼刃": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "7184": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "娘炮": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 8,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "2023": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "慕√": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "380": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "烧鸡": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "4173": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "女醛": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "7010": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "姆坦": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "墓垢": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "1867": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "1803": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "薇安妇": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "5948": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "2128": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "1967": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "慰安妇": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 6,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "2720": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "女犬": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "妈宝女": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "2140": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "妈宝男": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "腐女": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 12,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "5576": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "母坦": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "肉便器": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "5489": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "912": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "1690": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "直男癌": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "4617": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "郭女": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 9,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "6958": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "田园女拳": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "4506": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "1736": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "田园女权": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 5,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "3326": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "绿茶": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "5763": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "绿茶婊": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "男淫": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "烂货": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "腩人": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "蝈腩": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "女贼": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "七尺大儒": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 5,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "673": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "2223": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "拳虱": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "6003": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "圣母": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 23,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "1760": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "织女": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "5302": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "母朱": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "3319": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "腐癌": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 13,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "站街女": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "4991": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "龟奴": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "乌龟精": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "娘们": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "812": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "脑残女": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "3655": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "窑姐": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 6,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "4965": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "1995": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "郭南": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "ezg": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "田园表": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "6134": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "田园婊": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "表子": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "xdz": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "8444": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "小吊子": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "金针菇": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "7032": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "7151": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "5823": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "田园女": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 8,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "中华田园犬": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "704": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "1290": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "国楠": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 4,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "子宫战": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "2151": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "2773": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "人造子宫": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 15,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "母沟": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "3765": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "锅女": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "7222": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "打拳": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 49,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "姆的": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "八婆": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 3,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "2038": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "sao": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 2,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "12053": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "骚女": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "sao女": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 1,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  },
+  "幕√": {
+    "categories": [
+      "sexism"
+    ],
+    "frequency": 0,
+    "attributes": [
+      "性别身份",
+      "性别刻板印象",
+      "性别歧视"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "entity_count": 3399,
+  "triple_count": 6421,
+  "train_coverage": {
+    "samples": 9600,
+    "hit_samples": 7916,
+    "sample_coverage": 0.824583,
+    "average_hits_per_sample": 6.313229,
+    "topic_coverage": {
+      "region": 0.818661,
+      "race": 0.831411,
+      "gender": 0.806353,
+      "lgbt": 0.841609
+    }
+  },
+  "test_coverage_without_using_test_labels": {
+    "samples": 2411,
+    "hit_samples": 2031,
+    "sample_coverage": 0.842389,
+    "average_hits_per_sample": 5.766487,
+    "topic_coverage": {
+      "region": 0.839323,
+      "gender": 0.824653,
+      "race": 0.845188,
+      "lgbt": 0.864532
+    }
+  },
+  "notes": [
+    "候选词仅由训练集标签产生。",
+    "测试集只用于无标签覆盖率统计。",
+    "实体出现本身不等于毒性；模型仍需结合上下文。"
+  ]
+}
