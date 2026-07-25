@@ -55,6 +55,13 @@ def normalize_entity(text):
     return text
 
 
+def is_valid_lexical_entity(text):
+    """Keep lexical items and reject JSON ids / overly broad tokens."""
+    if not text or text.isdigit() or len(text) < 2:
+        return False
+    return bool(re.search(r"[\u4e00-\u9fffA-Za-z]", text))
+
+
 def extract_entities(lexicon_dir):
     entities = {}
 
@@ -70,11 +77,8 @@ def extract_entities(lexicon_dir):
         data = load_json(path)
 
         for key, value in data.items():
+            # ToxiCN lexicon keys are record ids, not lexical entities.
             candidates = []
-
-            if isinstance(key, str):
-                candidates.append(key)
-
             if isinstance(value, str):
                 candidates.append(value)
             elif isinstance(value, list):
@@ -82,7 +86,7 @@ def extract_entities(lexicon_dir):
 
             for candidate in candidates:
                 entity = normalize_entity(candidate)
-                if not entity:
+                if not is_valid_lexical_entity(entity):
                     continue
 
                 entities.setdefault(entity, set()).add(category)
@@ -260,7 +264,8 @@ def main():
     entities = extract_entities(args.lexicon_dir)
 
     frequency = count_entity_frequency(
-        [args.train, args.test],
+        # Test text must not influence graph entity selection or ranking.
+        [args.train],
         entities.keys(),
     )
 
@@ -278,3 +283,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
