@@ -11,6 +11,7 @@ from tqdm import tqdm
 import time
 import json
 import copy
+import os
 from src.datasets import get_time_dif, to_tensor, convert_onehot
 from src.Models import *
 # from src.losses import *
@@ -23,10 +24,14 @@ def train(config, train_iter, dev_iter, test_iter, task=1):
     embed_model = Bert_Layer(config).to(config.device)
     model = TwoLayerFFNNLayer(config).to(config.device)
 
+    pretrained_name = os.path.basename(
+        os.path.normpath(config.model_name)
+    )
     model_name = (
-        "{}-NN_ML-{}_D-{}_B-{}_E-{}_Lr-{}_aplha-{}"
+        "{}-{}-NN_ML-{}_D-{}_B-{}_E-{}_Lr-{}_aplha-{}"
         .format(
-            config.model_name,
+            config.experiment_name,
+            pretrained_name,
             config.pad_size,
             config.dropout,
             config.batch_size,
@@ -113,9 +118,16 @@ def train(config, train_iter, dev_iter, test_iter, task=1):
             )
 
             # logit 和 label 都在同一设备
-            loss = loss_fn(
+            classification_loss = loss_fn(
                 logit,
                 label,
+            )
+            kg_loss = model.kg_auxiliary_loss(
+                args.get("kg_ids")
+            )
+            loss = (
+                classification_loss
+                + config.kg_loss_weight * kg_loss
             )
 
             # 反向传播
