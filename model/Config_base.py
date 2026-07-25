@@ -50,6 +50,10 @@ class Config_base(object):
         self.kg_dim = 5
         self.kg_hidden_dim = 128
         self.kg_max_neighbors = 12
+        self.kg_hops = 2
+        self.kg_loss_weight = 0.05
+        self.kg_margin = 1.0
+        self.experiment_name = "kg-reasoning-v5"
 
         # train
         self.device = torch.device('cuda:0' if torch.cuda.is_available() else 'cpu')   # 设备
