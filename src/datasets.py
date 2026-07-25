@@ -135,7 +135,11 @@ class Datasets(Dataset):
             if entity not in all_entity2id:
                 continue
             frequency = int(info.get("frequency", 0))
-            if entity.isdigit() or len(entity) < 2 or frequency < 2:
+            if entity.isdigit() or frequency < 2:
+                continue
+            # Keep common one-character slurs while suppressing rare,
+            # ambiguous one-character substring matches.
+            if len(entity) == 1 and frequency < 5:
                 continue
 
             self.entity2id[entity] = int(all_entity2id[entity])
