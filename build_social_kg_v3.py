@@ -56,8 +56,8 @@ def normalize_entity(text):
 
 
 def is_valid_lexical_entity(text):
-    """Keep lexical items and reject JSON ids / overly broad tokens."""
-    if not text or text.isdigit() or len(text) < 2:
+    """Keep lexical keys and reject empty/numeric records."""
+    if not text or text.isdigit():
         return False
     return bool(re.search(r"[\u4e00-\u9fffA-Za-z]", text))
 
@@ -76,20 +76,15 @@ def extract_entities(lexicon_dir):
         path = os.path.join(lexicon_dir, filename)
         data = load_json(path)
 
-        for key, value in data.items():
-            # ToxiCN lexicon keys are record ids, not lexical entities.
-            candidates = []
-            if isinstance(value, str):
-                candidates.append(value)
-            elif isinstance(value, list):
-                candidates.extend(value)
+        for key in data:
+            # ToxiCN maps lexical terms to tokenizer-id lists.  Only the
+            # dictionary key is an entity; values such as [4868, 5307] are
+            # token ids and must never become graph nodes.
+            entity = normalize_entity(key)
+            if not is_valid_lexical_entity(entity):
+                continue
 
-            for candidate in candidates:
-                entity = normalize_entity(candidate)
-                if not is_valid_lexical_entity(entity):
-                    continue
-
-                entities.setdefault(entity, set()).add(category)
+            entities.setdefault(entity, set()).add(category)
 
     return entities
 
