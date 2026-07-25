@@ -24,7 +24,7 @@ class Config_base(object):
         self.lexicon_path = path.dirname(path.dirname(__file__))+'/'+ dataset + '/lexicon/'        # 数据集、模型训练结果                               # 词表
         self.result_path = path.dirname(path.dirname(__file__))+'/' + dataset + '/result'
         self.checkpoint_path = path.dirname(path.dirname(__file__))+'/'+ dataset + '/saved_dict'        # 数据集、模型训练结果
-        self.data_path = self.checkpoint_path + '/data.tar'
+        self.data_path = self.checkpoint_path + '/data_kg_struct_v4.tar'
         # self.log_path = path.dirname(path.dirname(__file__))+'/'+ dataset + '/log/' + self.model_name
         # self.embedding_pretrained = torch.tensor(
         #     np.load(path.dirname(path.dirname(__file__))+'/'+ 'THUCNews' + '/data/' + embedding)["embeddings"].astype('float32'))\
@@ -49,6 +49,7 @@ class Config_base(object):
         self.use_kg = True
         self.kg_dim = 5
         self.kg_hidden_dim = 128
+        self.kg_max_neighbors = 12
 
         # train
         self.device = torch.device('cuda:0' if torch.cuda.is_available() else 'cpu')   # 设备
@@ -73,3 +74,4 @@ if __name__ == '__main__':
     print(config.word2vec_path)
     print(path.dirname(__file__))
     print(path.dirname(path.dirname(__file__)))
+
