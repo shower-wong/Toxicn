@@ -134,11 +134,12 @@ class Datasets(Dataset):
         for entity, info in social_lexicon.items():
             if entity not in all_entity2id:
                 continue
+            frequency = int(info.get("frequency", 0))
+            if entity.isdigit() or len(entity) < 2 or frequency < 2:
+                continue
 
             self.entity2id[entity] = int(all_entity2id[entity])
-            self.entity_frequency[entity] = int(
-                info.get("frequency", 0)
-            )
+            self.entity_frequency[entity] = frequency
 
         # 先按长度降序，再按语料频率降序。
         self.match_entities = sorted(
@@ -247,7 +248,7 @@ class Datasets(Dataset):
             ori_text = row['content']
             row["kg_ids"] = self.match_kg_entities(
                 ori_text,
-                max_entities=4,
+                max_entities=8,
             )
 
             text = self.tokenizer(ori_text, add_special_tokens=self.add_special_tokens,
@@ -381,5 +382,6 @@ def convert_onehot(config, label):
     onehot_label = [0 for i in range(config.num_classes)]
     onehot_label[int(label)] = 1
     return onehot_label
+
 
 
