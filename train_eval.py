@@ -47,6 +47,14 @@ def train(config, train_iter, dev_iter, test_iter, task=1):
                 "lr": 2e-4,
             },
             {
+                "params": model.relation_embedding.parameters(),
+                "lr": 2e-4,
+            },
+            {
+                "params": model.kg_attention.parameters(),
+                "lr": 1e-4,
+            },
+            {
                 "params": model.kg_projection.parameters(),
                 "lr": 1e-4,
             },
@@ -383,3 +391,4 @@ def save_best(config, epoch, model_name, embed_model, model, score, max_score):
         return curr_score
     else:
         return max_score
+
