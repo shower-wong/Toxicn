@@ -91,7 +91,12 @@ class TwoLayerFFNNLayer(nn.Module):
             relation: idx
             for idx, relation in enumerate(sorted(relation_names), start=1)
         }
+        inverse_relation2id = {
+            relation: idx + len(relation2id)
+            for idx, relation in enumerate(sorted(relation_names), start=1)
+        }
         num_entities = max(map(int, entity2id.values()), default=0) + 1
+        self.num_kg_entities = num_entities
 
         self.kg_embedding = nn.Embedding(
             num_embeddings=num_entities,
@@ -99,7 +104,7 @@ class TwoLayerFFNNLayer(nn.Module):
             padding_idx=0,
         )
         self.relation_embedding = nn.Embedding(
-            len(relation2id) + 1,
+            len(relation2id) + len(inverse_relation2id) + 1,
             self.kg_dim,
             padding_idx=0,
         )
@@ -110,7 +115,9 @@ class TwoLayerFFNNLayer(nn.Module):
             tail_id = int(entity2id[tail])
             relation_id = relation2id[relation]
             neighbors[head_id].append((tail_id, relation_id))
-            neighbors[tail_id].append((head_id, relation_id))
+            neighbors[tail_id].append(
+                (head_id, inverse_relation2id[relation])
+            )
 
         max_neighbors = int(getattr(config, "kg_max_neighbors", 12))
         neighbor_ids = torch.zeros(
@@ -129,6 +136,8 @@ class TwoLayerFFNNLayer(nn.Module):
         self.register_buffer(
             "neighbor_relation_ids", neighbor_relation_ids
         )
+        self.kg_hops = int(getattr(config, "kg_hops", 2))
+        self.kg_margin = float(getattr(config, "kg_margin", 1.0))
 
 
         fusion_dim = self.bert_dim
@@ -169,6 +178,54 @@ class TwoLayerFFNNLayer(nn.Module):
             nn.Linear(256, config.num_classes)
         )
 
+    def _neighbor_messages(self, entity_ids):
+        neighbor_ids = self.neighbor_ids[entity_ids]
+        relation_ids = self.neighbor_relation_ids[entity_ids]
+        mask = (neighbor_ids != 0).unsqueeze(-1).float()
+        messages = (
+            self.kg_embedding(neighbor_ids)
+            + self.relation_embedding(relation_ids)
+        )
+        mean = (
+            (messages * mask).sum(dim=-2)
+            / mask.sum(dim=-2).clamp(min=1.0)
+        )
+        return mean, neighbor_ids, relation_ids, mask
+
+    def kg_auxiliary_loss(self, kg_ids):
+        """TransE-style loss on graph edges touched by the current batch."""
+        kg_ids = kg_ids.to(
+            self.kg_embedding.weight.device,
+            dtype=torch.long,
+        )
+        tail_ids = self.neighbor_ids[kg_ids]
+        relation_ids = self.neighbor_relation_ids[kg_ids]
+        valid = tail_ids != 0
+        if not valid.any():
+            return self.kg_embedding.weight.sum() * 0.0
+
+        head = self.kg_embedding(kg_ids).unsqueeze(-2)
+        relation = self.relation_embedding(relation_ids)
+        positive_tail = self.kg_embedding(tail_ids)
+        negative_ids = torch.randint(
+            1,
+            self.num_kg_entities,
+            tail_ids.shape,
+            device=tail_ids.device,
+        )
+        negative_tail = self.kg_embedding(negative_ids)
+
+        positive_score = torch.norm(
+            head + relation - positive_tail, p=1, dim=-1
+        )
+        negative_score = torch.norm(
+            head + relation - negative_tail, p=1, dim=-1
+        )
+        loss = torch.relu(
+            self.kg_margin + positive_score - negative_score
+        )
+        return loss[valid].mean()
+
     def forward(
         self,
         att_input,
@@ -186,18 +243,23 @@ class TwoLayerFFNNLayer(nn.Module):
         )
 
         entity_emb = self.kg_embedding(kg_ids)
-        neighbor_ids = self.neighbor_ids[kg_ids]
-        neighbor_relation_ids = self.neighbor_relation_ids[kg_ids]
-        neighbor_mask = (neighbor_ids != 0).unsqueeze(-1).float()
-        neighbor_messages = (
-            self.kg_embedding(neighbor_ids)
-            + self.relation_embedding(neighbor_relation_ids)
+        hop1, neighbor_ids, relation_ids, neighbor_mask = (
+            self._neighbor_messages(kg_ids)
         )
-        neighbor_mean = (
-            (neighbor_messages * neighbor_mask).sum(dim=2)
-            / neighbor_mask.sum(dim=2).clamp(min=1.0)
-        )
-        graph_emb = entity_emb + neighbor_mean
+        graph_emb = entity_emb + hop1
+
+        if self.kg_hops >= 2:
+            hop2, _, _, _ = self._neighbor_messages(neighbor_ids)
+            first_level = (
+                self.kg_embedding(neighbor_ids)
+                + self.relation_embedding(relation_ids)
+                + hop2
+            )
+            hop2_to_source = (
+                (first_level * neighbor_mask).sum(dim=2)
+                / neighbor_mask.sum(dim=2).clamp(min=1.0)
+            )
+            graph_emb = graph_emb + 0.5 * hop2_to_source
 
         entity_mask = kg_ids != 0
         text_context = pooled_emb.unsqueeze(1).expand(
